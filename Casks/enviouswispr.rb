@@ -1,6 +1,6 @@
 cask "enviouswispr" do
-  version "2.6.2"
-  sha256 "cb3ba677b5621fb033dbb99c194b6bb08c4b69cbcb005b41535be12aedc3f9cb"
+  version "2.6.3"
+  sha256 "fc8f6b04f4639a4eb4be29c055ee0a655a8488be086461c57a86109679072787"
 
   url "https://github.com/saurabhav88/EnviousWispr/releases/download/v#{version}/EnviousWispr-#{version}.dmg"
   name "EnviousWispr"
